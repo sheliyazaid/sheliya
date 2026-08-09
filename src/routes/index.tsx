@@ -58,15 +58,17 @@ function Home() {
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-24">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-primary animate-rise">
-              Since 2015 · 650+ projects delivered
+              Founded 2025 • Custom Digital Solutions
             </span>
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] sm:text-5xl lg:text-6xl animate-rise">
-              We build digital products that move the business, not just the metrics
+              From Business Ideas to Powerful Digital Products
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg animate-rise">
-              SHELIYA is a digital product engineering and growth agency. We design, build, test and scale web
-              platforms, mobile apps, commerce systems and cloud infrastructure for companies across 38 countries —
-              with senior teams, written estimates and demos every two weeks.
+              SHELIYA is a software development agency focused on creating modern digital
+              solutions for businesses. From responsive websites and e-commerce platforms
+              to SaaS products, ERP systems, CRM solutions and custom web applications,
+              we build software that simplifies operations, improves productivity and
+              supports long-term business growth.
             </p>
             <div className="mt-8 flex flex-wrap gap-3 animate-rise">
               <Link
@@ -83,7 +85,11 @@ function Home() {
               </Link>
             </div>
             <div className="mt-9 flex flex-wrap gap-x-7 gap-y-3 text-xs text-ink-muted">
-              {["ISO-aligned delivery process", "You own 100% of the IP", "Average client tenure 3+ years"].map((t) => (
+              {[
+                "Custom-built for your business",
+                "Scalable & modern architecture",
+                "Complete source code ownership"
+              ].map((t) => (
                 <span key={t} className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="size-4 text-primary" /> {t}
                 </span>
@@ -102,13 +108,13 @@ function Home() {
               />
             </div>
             <div className="absolute -bottom-6 -left-4 hidden rounded-xl border border-white/10 bg-ink/90 p-4 backdrop-blur sm:block">
-              <p className="text-2xl font-extrabold text-primary">98%</p>
-              <p className="text-[11px] uppercase tracking-wider text-ink-muted">On-time delivery rate</p>
+              <p className="text-2xl font-extrabold text-primary">7%</p>
+              <p className="text-[11px] uppercase tracking-wider text-ink-muted">Core Services</p>
             </div>
-            <div className="absolute -right-3 -top-5 hidden rounded-xl border border-white/10 bg-ink/90 p-4 backdrop-blur sm:block">
+            {/* <div className="absolute -right-3 -top-5 hidden rounded-xl border border-white/10 bg-ink/90 p-4 backdrop-blur sm:block">
               <p className="text-2xl font-extrabold text-primary">180+</p>
               <p className="text-[11px] uppercase tracking-wider text-ink-muted">In-house specialists</p>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

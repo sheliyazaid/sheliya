@@ -8,11 +8,13 @@ import {
   Scripts,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
-
+import { ChevronUp } from "lucide-react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
+import { MessageCircle, PhoneCall } from "lucide-react";
+import { COMPANY } from "@/data/site";
 
 function NotFoundComponent() {
   return (
@@ -90,7 +92,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/icon.png", type: "image/png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -119,6 +121,56 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function FloatingContactButtons() {
+  const rawNumber = COMPANY.altPhone.replace(/\D/g, "");
+  const whatsappUrl = `https://wa.me/${rawNumber}`;
+  const rawPhoneNumber = COMPANY.phone.replace(/\D/g, "");
+  const telHref = `tel:+${rawPhoneNumber}`;
+
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
+  };
+
+  return (
+    <>
+      {/* Left Side - Scroll to Top */}
+      <div className="fixed bottom-5 left-5 z-60">
+        <button
+          onClick={scrollToTop}
+          aria-label="Scroll to Top"
+          className="group flex h-14 w-14 items-center justify-center rounded-full border border-white/10 bg-primary text-primary-foreground shadow-[0_10px_30px_rgba(37,99,235,0.45)] backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:shadow-[0_15px_40px_rgba(37,99,235,0.7)]"
+        >
+          <ChevronUp className="h-8 w-8 transition-transform duration-300 group-hover:-translate-y-1" />
+        </button>
+      </div>
+
+      {/* Right Side */}
+      <div className="fixed bottom-5 right-5 z-60 flex flex-col gap-4">
+        {/* WhatsApp */}
+        <a
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_10px_30px_rgba(37,211,102,0.45)] transition-all duration-300 hover:scale-110 hover:shadow-[0_15px_40px_rgba(37,211,102,0.7)]"
+        >
+          <MessageCircle className="h-8 w-8" />
+        </a>
+
+        {/* Call */}
+        <a
+          href={telHref}
+          className="group flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[0_10px_30px_rgba(37,99,235,0.45)] transition-all duration-300 hover:scale-110 hover:shadow-[0_15px_40px_rgba(37,99,235,0.7)]"
+        >
+          <PhoneCall className="h-8 w-8 " />
+        </a>
+      </div>
+    </>
+  );
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
@@ -131,6 +183,7 @@ function RootComponent() {
           <Outlet />
         </main>
         <Footer />
+        <FloatingContactButtons />
       </div>
     </QueryClientProvider>
   );

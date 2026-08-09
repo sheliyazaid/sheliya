@@ -12,7 +12,7 @@ const NAV = [
   { to: "/case-studies", label: "Case Studies" },
   { to: "/industries", label: "Industries" },
   { to: "/pricing", label: "Pricing" },
-  { to: "/blog", label: "Insights" },
+  { to: "/blog", label: "Blog" },
 ] as const;
 
 const MORE = [
@@ -46,14 +46,14 @@ export function Header() {
   return (
     <header
       className={cn(
-        "sticky top-0 z-50 w-full border-b transition-colors duration-300",
+        "relative sticky top-0 z-50 w-full border-b transition-colors duration-300",
         scrolled ? "border-border bg-background/90 backdrop-blur-md" : "border-transparent bg-background",
       )}
     >
       <div className="hidden border-b border-border/70 bg-ink text-ink-foreground lg:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2 text-xs">
           <p className="text-ink-muted">
-            {COMPANY.tagline} · Ahmedabad · Dubai · San Francisco
+            {COMPANY.tagline} · Based in India · 
           </p>
           <div className="flex items-center gap-5">
             <a href={`tel:${COMPANY.phone.replace(/\s/g, "")}`} className="flex items-center gap-1.5 text-ink-muted transition-colors hover:text-ink-foreground">
@@ -67,16 +67,16 @@ export function Header() {
       </div>
 
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
-        <Link to="/" className="group flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <span className="grid size-9 place-items-center rounded-md bg-brand-gradient text-sm font-bold text-primary-foreground shadow-lift transition-transform duration-300 group-hover:rotate-6">
-            S
-          </span>
-          <span className="text-lg font-extrabold tracking-tight">
-            SHELIYA
-            <span className="ml-1 hidden text-[10px] font-semibold uppercase tracking-[0.2em] text-muted-foreground sm:inline">
-              Agency
-            </span>
-          </span>
+        <Link
+          to="/"
+          className="group"
+          onClick={() => setOpen(false)}
+        >
+          <img
+            src="/navbarLogo.png"
+            alt="Sheliya"
+           className="h-18 w-auto transition-transform duration-300 group-hover:scale-105"
+          />
         </Link>
 
         <nav className="hidden items-center gap-1 xl:flex">
@@ -151,7 +151,7 @@ export function Header() {
       </div>
 
       {open ? (
-        <div className="fixed inset-x-0 bottom-0 top-[73px] z-40 overflow-y-auto border-t border-border bg-background px-6 py-6 xl:hidden">
+        <div className="absolute inset-x-0 top-full z-50 max-h-[calc(100vh-6rem)] overflow-y-auto border-t border-border bg-background px-6 py-6 xl:hidden">
           <div className="flex flex-col gap-1">
             {[...NAV, ...MORE].map((item) => (
               <Link

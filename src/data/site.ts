@@ -1,25 +1,27 @@
 export const COMPANY = {
   name: "SHELIYA",
-  tagline: "Digital Product Engineering & Growth Agency",
-  founded: 2015,
+  tagline: "Engineering Digital Excellence",
+  founded: 2025,
   email: "hello@sheliya.com",
   sales: "sales@sheliya.com",
-  phone: "+91 98250 12345",
-  altPhone: "+1 (415) 555 0188",
-  address: "402, Titanium Square, Thaltej, Ahmedabad, Gujarat 380059, India",
-  offices: [
-    { city: "Ahmedabad, India", line: "402, Titanium Square, Thaltej — 380059", phone: "+91 98250 12345" },
-    { city: "Dubai, UAE", line: "Office 1206, Business Bay Tower, Dubai", phone: "+971 50 123 4567" },
-    { city: "San Francisco, USA", line: "545 Mission Street, Suite 300, CA 94105", phone: "+1 (415) 555 0188" },
+  phone: "+91 85918 11232",
+  altPhone: "+91 98337 93375",
+  address: "Western Park, Kashimira, Mira Road (E), Thane, Maharashtra 401107, India",
+   offices: [
+    {
+      city: "Mira Road, India",
+      line: "Western Park, Kashimira, Mira Road (E), Thane — 401107",
+      phone: "+91 85918 11232",
+    },
   ],
   hours: "Mon – Fri, 9:30 AM – 7:00 PM IST",
 };
 
 export const STATS = [
-  { value: "10+", label: "Years in business" },
-  { value: "650+", label: "Projects delivered" },
-  { value: "180+", label: "Engineers & designers" },
-  { value: "38", label: "Countries served" },
+  { value: "2025", label: "Founded" },
+  { value: "10+", label: "Projects Delivered" },
+  { value: "5+", label: "Digital Solutions" },
+  { value: "100%", label: "Commitment to Quality" },
 ];
 
 export type Service = {
@@ -35,202 +37,585 @@ export type Service = {
   faqs: { q: string; a: string }[];
 };
 
+
 export const SERVICES: Service[] = [
+  {
+    slug: "web-design",
+    title: "Web Design",
+    icon: "Palette",
+    short:
+      "Modern, responsive and conversion-focused website designs built around your brand and audience.",
+
+    overview: [
+      "We design websites that are more than visually attractive — they are structured to communicate your brand clearly, guide visitors naturally and create a strong digital first impression.",
+      "From landing pages and business websites to complete digital experiences, we focus on clean interfaces, responsive layouts, intuitive navigation and a design system that stays consistent across every screen."
+    ],
+
+    offerings: [
+      {
+        title: "Business & Corporate Websites",
+        text:
+          "Professional website designs for companies, agencies, startups and growing businesses that need a strong and credible online presence."
+      },
+      {
+        title: "Landing Page Design",
+        text:
+          "Focused landing pages designed around a specific goal — generating leads, promoting a service, launching a product or driving conversions."
+      },
+      {
+        title: "UI/UX Design",
+        text:
+          "User-focused interfaces with clear information architecture, intuitive navigation and smooth experiences across desktop, tablet and mobile."
+      },
+      {
+        title: "Website Redesign",
+        text:
+          "Modernise an outdated website with a cleaner visual system, better user experience, improved responsiveness and stronger conversion paths."
+      }
+    ],
+
+    tech: [
+      "Figma",
+      "Adobe XD",
+      "Photoshop",
+      "Illustrator",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+
+    deliverables: [
+      "Website wireframes",
+      "High-fidelity UI designs",
+      "Responsive design layouts",
+      "Design system",
+      "Developer-ready design files"
+    ],
+
+    engagement:
+      "Fixed-scope design project, redesign engagement or ongoing design support",
+
+    faqs: [
+      {
+        q: "Do you design websites for mobile as well?",
+        a:
+          "Yes. Every website design is planned for desktop, tablet and mobile so the experience remains consistent across different screen sizes."
+      },
+      {
+        q: "Can you redesign my existing website?",
+        a:
+          "Yes. We can redesign an existing website while improving its visual appearance, structure, usability and overall user experience."
+      }
+    ]
+  },
+
   {
     slug: "web-development",
     title: "Web Development",
     icon: "Globe",
-    short: "High-performance websites, portals and web apps built on modern stacks.",
+    short:
+      "Fast, scalable and responsive websites developed with modern technologies and clean architecture.",
+
     overview: [
-      "We build web platforms that hold up under real traffic — marketing sites, customer portals, internal dashboards and complex SaaS products. Every build starts with an architecture review and ends with measurable Core Web Vitals.",
-      "Our web team works in two-week sprints with staging demos, so you always see working software instead of status reports.",
+      "We develop websites that combine strong design with reliable technology. From company websites and landing pages to complex business platforms, every project is built around performance, responsiveness and maintainability.",
+      "Whether you already have a design or need us to handle both design and development, we turn ideas into production-ready digital experiences that work smoothly across devices."
     ],
+
     offerings: [
-      { title: "Corporate & marketing websites", text: "SEO-first, CMS-driven sites with 90+ Lighthouse scores and structured data built in." },
-      { title: "SaaS & web applications", text: "Multi-tenant products with role-based access, billing, analytics and admin tooling." },
-      { title: "Progressive web apps", text: "Offline-capable, installable experiences that behave like native on any device." },
-      { title: "Headless commerce", text: "Storefronts on Shopify Hydrogen, Medusa or custom APIs with sub-second navigation." },
+      {
+        title: "Business Websites",
+        text:
+          "Fast and professional websites for businesses, agencies, startups, consultants and service providers."
+      },
+      {
+        title: "Corporate & Brand Websites",
+        text:
+          "Scalable websites designed to communicate your company's services, expertise, credibility and brand identity."
+      },
+      {
+        title: "Landing Pages",
+        text:
+          "High-converting landing pages built for campaigns, products, services, lead generation and marketing initiatives."
+      },
+      {
+        title: "Custom Website Development",
+        text:
+          "Custom-coded websites tailored to your exact business requirements instead of relying on unnecessary templates."
+      }
     ],
-    tech: ["React", "Next.js", "TypeScript", "Node.js", "Laravel", "PostgreSQL", "AWS", "Tailwind CSS"],
-    deliverables: ["Technical architecture document", "UI component library", "Automated test suite", "CI/CD pipeline", "90-day warranty support"],
-    engagement: "Fixed-scope, sprint-based or dedicated team",
+
+    tech: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "Firebase"
+    ],
+
+    deliverables: [
+      "Responsive website",
+      "Clean source code",
+      "Contact & lead forms",
+      "SEO-ready structure",
+      "Deployment & launch support"
+    ],
+
+    engagement:
+      "Fixed-scope project, milestone-based development or ongoing development support",
+
     faqs: [
-      { q: "How long does a typical website take?", a: "A marketing website runs 4–6 weeks. A web application with authentication, dashboards and integrations typically runs 10–16 weeks." },
-      { q: "Do you work with our existing codebase?", a: "Yes. We start with a two-week audit, document the risks, and then take over feature delivery or run alongside your in-house team." },
-    ],
+      {
+        q: "Can you develop from an existing design?",
+        a:
+          "Yes. You can provide your Figma or other design files and we can convert them into a responsive, production-ready website."
+      },
+      {
+        q: "Can you maintain the website after launch?",
+        a:
+          "Yes. We can provide ongoing maintenance, updates, improvements and technical support after the initial launch."
+      }
+    ]
   },
+
   {
-    slug: "mobile-app-development",
-    title: "Mobile App Development",
-    icon: "Smartphone",
-    short: "Native and cross-platform apps for iOS and Android with store-ready quality.",
-    overview: [
-      "From MVP to millions of installs, we design, build and maintain mobile products. We handle store submission, crash monitoring, phased rollouts and version support so your team can focus on the roadmap.",
-      "Cross-platform when speed matters, native when the hardware matters — we recommend honestly based on your use case.",
-    ],
-    offerings: [
-      { title: "React Native & Flutter apps", text: "One codebase, two platforms, near-native performance and shared design systems." },
-      { title: "Native iOS & Android", text: "Swift and Kotlin builds for camera, Bluetooth, AR, background location and heavy graphics." },
-      { title: "App modernisation", text: "Rewriting legacy apps with clean architecture, without losing users during migration." },
-      { title: "Release & growth support", text: "Store optimisation, staged rollouts, crash triage and monthly feature drops." },
-    ],
-    tech: ["React Native", "Flutter", "Swift", "Kotlin", "Firebase", "GraphQL", "Fastlane"],
-    deliverables: ["Clickable prototype", "Signed builds for QA", "Store listing assets", "Crash & analytics dashboard", "Source code handover"],
-    engagement: "Dedicated pod of 4–8 people",
-    faqs: [
-      { q: "Do you handle App Store submission?", a: "Yes — we manage developer accounts, certificates, review responses and phased releases as part of delivery." },
-      { q: "What about post-launch support?", a: "Most clients move to a monthly retainer covering OS updates, bug fixes and a fixed pool of feature hours." },
-    ],
-  },
-  {
-    slug: "ui-ux-design",
-    title: "UI/UX Design",
-    icon: "PenTool",
-    short: "Research-led product design, design systems and conversion-focused interfaces.",
-    overview: [
-      "Design at SHELIYA starts with users, not screens. We run interviews, map journeys, and validate with clickable prototypes before a single line of code is written.",
-      "Every project ships with a documented design system so your product stays consistent as it grows.",
-    ],
-    offerings: [
-      { title: "Product discovery & research", text: "Stakeholder workshops, user interviews, competitor teardown and a prioritised feature map." },
-      { title: "Interface & interaction design", text: "High-fidelity screens, motion specs and accessible components at WCAG AA." },
-      { title: "Design systems", text: "Tokenised libraries in Figma mapped one-to-one with your code components." },
-      { title: "Usability testing & CRO", text: "Moderated tests, heatmap analysis and A/B experiments tied to revenue metrics." },
-    ],
-    tech: ["Figma", "FigJam", "Maze", "Hotjar", "Storybook", "Framer"],
-    deliverables: ["Research report", "Information architecture", "Interactive prototype", "Design system file", "Developer handoff kit"],
-    engagement: "Discovery sprint or embedded designer",
-    faqs: [
-      { q: "Can you redesign without rebuilding?", a: "Often yes. We can re-skin an existing front end incrementally, screen by screen, with no backend changes." },
-      { q: "Do you test with real users?", a: "Yes — we recruit 5–8 participants per round and share recorded sessions with a prioritised fix list." },
-    ],
-  },
-  {
-    slug: "ecommerce-solutions",
-    title: "E-Commerce Solutions",
+    slug: "ecommerce",
+    title: "E-Commerce",
     icon: "ShoppingCart",
-    short: "Storefronts, marketplaces and B2B commerce that convert and scale.",
+    short:
+      "Complete e-commerce solutions built to help businesses sell products online and manage their digital store.",
+
     overview: [
-      "We build commerce experiences that survive sale-day traffic: fast catalogue browsing, frictionless checkout, and back-office tooling your operations team actually likes using.",
-      "Whether you sell 20 SKUs or 200,000, we architect for catalogue size, tax complexity and multi-warehouse fulfilment from day one.",
+      "We build e-commerce platforms that bring your products, customers, orders and business operations together in one seamless experience.",
+      "From a focused online store to a custom commerce platform, we build the storefront and supporting systems around your products, business model and operational requirements."
     ],
+
     offerings: [
-      { title: "Shopify & Shopify Plus", text: "Custom themes, apps, subscriptions and headless storefronts." },
-      { title: "Custom marketplaces", text: "Multi-vendor platforms with split payments, seller dashboards and dispute flows." },
-      { title: "B2B commerce portals", text: "Contract pricing, quote workflows, credit limits and ERP synchronisation." },
-      { title: "Checkout & conversion tuning", text: "Payment routing, one-page checkout and abandoned-cart recovery." },
+      {
+        title: "Online Stores",
+        text:
+          "Professional e-commerce websites with product catalogues, categories, search, cart, checkout and customer accounts."
+      },
+      {
+        title: "Custom E-Commerce Platforms",
+        text:
+          "Fully customised commerce experiences designed around unique product structures, business rules and customer journeys."
+      },
+      {
+        title: "Payment Integration",
+        text:
+          "Secure payment gateway integration supporting popular payment methods and transaction workflows."
+      },
+      {
+        title: "E-Commerce Admin Panels",
+        text:
+          "Centralised dashboards for managing products, inventory, customers, orders, offers and other store operations."
+      }
     ],
-    tech: ["Shopify", "Hydrogen", "Medusa", "WooCommerce", "Stripe", "Razorpay", "Algolia"],
-    deliverables: ["Catalogue migration plan", "Payment & tax configuration", "Storefront build", "Ops training session", "Peak-traffic load test"],
-    engagement: "Fixed-scope build plus growth retainer",
+
+    tech: [
+      "React",
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "Firebase",
+      "Razorpay",
+      "Stripe",
+      "Cloudinary"
+    ],
+
+    deliverables: [
+      "E-commerce storefront",
+      "Product management",
+      "Shopping cart & checkout",
+      "Payment integration",
+      "Admin dashboard"
+    ],
+
+    engagement:
+      "Fixed-scope e-commerce build, custom development or ongoing store support",
+
     faqs: [
-      { q: "Can you migrate our existing store?", a: "Yes — products, customers, orders, reviews and SEO redirects are all mapped and verified before go-live." },
-      { q: "Do you support multi-currency?", a: "We configure multi-currency, multi-language and region-specific tax rules as standard for global stores." },
-    ],
+      {
+        q: "Can you build a completely custom online store?",
+        a:
+          "Yes. We can build the storefront, backend, database, payment flow and administration system around your specific requirements."
+      },
+      {
+        q: "Can I manage products and orders myself?",
+        a:
+          "Yes. We can provide an admin panel through which your team can manage products, orders, customers, inventory and other store operations."
+      }
+    ]
   },
+
   {
-    slug: "digital-marketing",
-    title: "Digital Marketing & SEO",
-    icon: "TrendingUp",
-    short: "Search, content and paid campaigns measured against pipeline, not vanity metrics.",
-    overview: [
-      "Traffic is not the goal — qualified pipeline is. We run technical SEO, content programmes and paid acquisition as one system, with a single dashboard tying spend to revenue.",
-      "You get a named strategist, a monthly review call, and full access to every account we manage on your behalf.",
-    ],
-    offerings: [
-      { title: "Technical & on-page SEO", text: "Crawl audits, schema, internal linking, Core Web Vitals and index hygiene." },
-      { title: "Content strategy", text: "Keyword clusters, editorial calendar and long-form content written by domain writers." },
-      { title: "Paid media", text: "Google, Meta and LinkedIn campaigns with creative testing and offline conversion import." },
-      { title: "Analytics & attribution", text: "GA4, server-side tagging and Looker Studio dashboards you can actually read." },
-    ],
-    tech: ["GA4", "Google Ads", "Meta Ads", "Ahrefs", "Semrush", "Looker Studio", "HubSpot"],
-    deliverables: ["Audit & opportunity map", "12-month roadmap", "Monthly performance report", "Content calendar", "Attribution dashboard"],
-    engagement: "Monthly retainer, 6-month minimum",
-    faqs: [
-      { q: "When will we see results?", a: "Paid campaigns produce data in weeks. Organic search compounding typically becomes visible between months 4 and 7." },
-      { q: "Do we own the ad accounts?", a: "Always. We work inside your accounts and hand over admin access on day one." },
-    ],
-  },
-  {
-    slug: "cloud-devops",
-    title: "Cloud & DevOps",
+    slug: "saas",
+    title: "SaaS Development",
     icon: "Cloud",
-    short: "Infrastructure, automation and cost control across AWS, Azure and GCP.",
+    short:
+      "Custom SaaS products designed, developed and structured for recurring users, subscriptions and long-term growth.",
+
     overview: [
-      "We take teams from manual deploys to reliable, observable, automated infrastructure — usually while cutting cloud spend by 20–40%.",
-      "Everything is codified: no snowflake servers, no undocumented consoles, no single person holding the keys.",
+      "We build SaaS products that turn business ideas into usable software platforms. From MVPs to feature-rich web products, we focus on creating a strong foundation that can evolve as your user base grows.",
+      "Our SaaS development approach covers the complete product experience — authentication, user roles, dashboards, subscriptions, business logic, administration and integrations."
     ],
+
     offerings: [
-      { title: "Cloud migration", text: "Lift-and-shift or re-architecture with rollback plans and zero-downtime cutovers." },
-      { title: "CI/CD automation", text: "Pipelines with automated tests, preview environments and one-click rollback." },
-      { title: "Observability", text: "Centralised logs, metrics, tracing and on-call alerting that reduces noise." },
-      { title: "FinOps & cost optimisation", text: "Right-sizing, reserved capacity planning and per-team cost visibility." },
+      {
+        title: "SaaS MVP Development",
+        text:
+          "Turn your product idea into a focused minimum viable product that can be launched, tested and improved with real users."
+      },
+      {
+        title: "Custom SaaS Platforms",
+        text:
+          "Build complete web-based software products with user accounts, dashboards, workflows, permissions and business logic."
+      },
+      {
+        title: "Subscription & Billing",
+        text:
+          "Subscription plans, payment flows, billing logic and account management for recurring-revenue products."
+      },
+      {
+        title: "SaaS Admin Panels",
+        text:
+          "Powerful administration dashboards for managing users, subscriptions, content, analytics and platform operations."
+      }
     ],
-    tech: ["AWS", "Azure", "GCP", "Kubernetes", "Terraform", "Docker", "GitHub Actions", "Grafana"],
-    deliverables: ["Infrastructure-as-code repo", "Runbooks", "Monitoring dashboards", "Disaster recovery plan", "Cost baseline report"],
-    engagement: "Project engagement or fractional DevOps",
+
+    tech: [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "PostgreSQL",
+      "Firebase",
+      "Razorpay"
+    ],
+
+    deliverables: [
+      "Product architecture",
+      "Authentication & user management",
+      "User dashboards",
+      "Admin dashboard",
+      "Deployment-ready application"
+    ],
+
+    engagement:
+      "MVP development, milestone-based product development or long-term product partnership",
+
     faqs: [
-      { q: "Can you work with our existing cloud account?", a: "Yes. We audit first, document findings, and change nothing in production without an approved plan." },
-      { q: "Do you provide 24/7 support?", a: "We offer follow-the-sun on-call coverage as an add-on with defined response SLAs." },
-    ],
+      {
+        q: "Can you build a SaaS product from just an idea?",
+        a:
+          "Yes. We can help turn your idea into a structured product by defining the core features, user flows and technical requirements before development begins."
+      },
+      {
+        q: "Can the SaaS product support multiple types of users?",
+        a:
+          "Yes. We can implement role-based access and different dashboards or permissions based on your business requirements."
+      }
+    ]
   },
+
   {
-    slug: "ai-data",
-    title: "AI & Data Engineering",
-    icon: "Sparkles",
-    short: "Practical AI features, data pipelines and dashboards that inform decisions.",
+    slug: "erp",
+    title: "ERP Solutions",
+    icon: "Building2",
+    short:
+      "Custom ERP systems that connect business operations, data and workflows through one central platform.",
+
     overview: [
-      "We build AI into products where it earns its place: support automation, document extraction, search, forecasting and recommendations — with clear evaluation and guardrails.",
-      "Before models, we fix data. Clean pipelines and a warehouse your analysts trust come first.",
+      "We develop ERP solutions that help businesses manage their core operations from a single system instead of relying on disconnected tools and spreadsheets.",
+      "From sales and inventory to employees, customers, reports and internal workflows, we structure the platform around how your business actually operates."
     ],
+
     offerings: [
-      { title: "LLM product features", text: "Retrieval-augmented assistants, summarisation and classification with evaluation harnesses." },
-      { title: "Data platform engineering", text: "ELT pipelines, warehouse modelling and data quality monitoring." },
-      { title: "Predictive analytics", text: "Demand forecasting, churn scoring and pricing models deployed to production." },
-      { title: "BI & reporting", text: "Self-serve dashboards with defined metrics and a single source of truth." },
+      {
+        title: "Custom ERP Development",
+        text:
+          "ERP platforms designed around your company's specific departments, workflows, processes and reporting requirements."
+      },
+      {
+        title: "Inventory & Stock Management",
+        text:
+          "Track products, stock levels, purchases, sales, movements and inventory-related operations from one system."
+      },
+      {
+        title: "Sales & Purchase Management",
+        text:
+          "Manage quotations, orders, purchases, invoices and related business workflows through a central platform."
+      },
+      {
+        title: "Reports & Admin Dashboard",
+        text:
+          "Centralised dashboards and reports that give management a clearer view of business activity and performance."
+      }
     ],
-    tech: ["Python", "OpenAI", "LangChain", "dbt", "Snowflake", "BigQuery", "Airflow", "pgvector"],
-    deliverables: ["Feasibility assessment", "Data model documentation", "Evaluation report", "Deployed pipeline", "Cost-per-query analysis"],
-    engagement: "Pilot first, then scale",
+
+    tech: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "PostgreSQL",
+      "Firebase",
+      "REST APIs"
+    ],
+
+    deliverables: [
+      "ERP architecture",
+      "Role-based access",
+      "Business modules",
+      "Admin dashboard",
+      "Reports & data management"
+    ],
+
+    engagement:
+      "Module-based development, custom ERP project or ongoing enhancement",
+
     faqs: [
-      { q: "Is our data used to train models?", a: "No. We use enterprise endpoints with training disabled, and can deploy fully self-hosted models where required." },
-      { q: "How do you avoid hallucinations?", a: "Retrieval grounding, strict output schemas, confidence thresholds and human review on high-risk actions." },
-    ],
+      {
+        q: "Can the ERP be customised for our business?",
+        a:
+          "Yes. The ERP can be structured around your company's departments, workflows, permissions, data and operational requirements."
+      },
+      {
+        q: "Can we add more modules later?",
+        a:
+          "Yes. We recommend building ERP systems in a modular way so additional features and departments can be introduced as your business grows."
+      }
+    ]
   },
+
   {
-    slug: "software-testing",
-    title: "QA & Software Testing",
-    icon: "ShieldCheck",
-    short: "Manual and automated QA, performance testing and security assurance.",
+    slug: "crm",
+    title: "CRM Development",
+    icon: "Users",
+    short:
+      "Custom CRM systems that help businesses manage leads, customers, sales pipelines and relationships.",
+
     overview: [
-      "Our QA practice plugs into your sprint from day one — not as a gate at the end. Test cases are written alongside stories and automation grows with the product.",
-      "We report in plain language: what is broken, how severe it is, and what it blocks.",
+      "We build CRM platforms that give teams a structured way to manage leads, customer information, sales activities and follow-ups from one place.",
+      "Instead of forcing your business into a generic CRM, we can create workflows and dashboards around the way your sales and customer teams actually work."
     ],
+
     offerings: [
-      { title: "Test automation", text: "End-to-end suites in Playwright and Cypress running on every pull request." },
-      { title: "Manual & exploratory QA", text: "Device-lab coverage, regression packs and structured exploratory sessions." },
-      { title: "Performance testing", text: "Load, stress and soak testing with bottleneck analysis and tuning recommendations." },
-      { title: "Security testing", text: "OWASP Top 10 assessment, dependency scanning and remediation support." },
+      {
+        title: "Lead Management",
+        text:
+          "Capture, organise, assign and track leads through custom stages and sales workflows."
+      },
+      {
+        title: "Customer Management",
+        text:
+          "Maintain centralised customer profiles, communication history, activities and important relationship data."
+      },
+      {
+        title: "Sales Pipeline",
+        text:
+          "Visualise opportunities through different stages and give your team a clearer view of active and upcoming deals."
+      },
+      {
+        title: "CRM Dashboard & Reports",
+        text:
+          "Track leads, conversions, sales activity and team performance through focused dashboards and reports."
+      }
     ],
-    tech: ["Playwright", "Cypress", "JMeter", "k6", "Appium", "BrowserStack", "OWASP ZAP"],
-    deliverables: ["Test strategy", "Automated regression suite", "Defect reports", "Performance benchmark", "Release sign-off checklist"],
-    engagement: "Embedded QA or independent audit",
+
+    tech: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "PostgreSQL",
+      "Firebase",
+      "REST APIs"
+    ],
+
+    deliverables: [
+      "CRM architecture",
+      "Lead management system",
+      "Customer database",
+      "Sales pipeline",
+      "Reports & dashboards"
+    ],
+
+    engagement:
+      "Custom CRM development, module-based implementation or ongoing enhancement",
+
     faqs: [
-      { q: "Can you test a product you didn't build?", a: "Yes — independent QA is a large part of our work and often uncovers issues internal teams stop noticing." },
-      { q: "What coverage should we aim for?", a: "We target automation on critical user journeys first, typically reaching 70–80% of release-blocking risk within a quarter." },
-    ],
+      {
+        q: "Can you customise the CRM to our sales process?",
+        a:
+          "Yes. Lead stages, user roles, fields, workflows, dashboards and other CRM features can be designed around your sales process."
+      },
+      {
+        q: "Can we migrate existing customer data?",
+        a:
+          "Yes. Existing customer and lead data can be reviewed, structured and migrated into the new CRM based on the available data format."
+      }
+    ]
   },
+
+  {
+    slug: "web-applications",
+    title: "Web Applications",
+    icon: "LayoutDashboard",
+    short:
+      "Custom web applications built to solve specific business problems, automate workflows and simplify operations.",
+
+    overview: [
+      "We develop custom web applications for businesses that need more than a traditional website. These applications can be internal tools, customer portals, management systems, dashboards or completely custom digital products.",
+      "Every application is designed around the users, workflows and business rules that make your product unique, with a focus on usability, performance and scalability."
+    ],
+
+    offerings: [
+      {
+        title: "Custom Business Applications",
+        text:
+          "Purpose-built web applications for managing specific business processes, teams, operations and workflows."
+      },
+      {
+        title: "Customer & Partner Portals",
+        text:
+          "Secure portals where customers, vendors or partners can access information, submit requests and manage their activities."
+      },
+      {
+        title: "Dashboards & Management Systems",
+        text:
+          "Interactive dashboards that bring important business data, operations and controls into one central interface."
+      },
+      {
+        title: "Workflow Automation",
+        text:
+          "Digitise repetitive manual processes with structured workflows, role-based actions and automated business logic."
+      }
+    ],
+
+    tech: [
+      "React",
+      "Next.js",
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "PostgreSQL",
+      "Firebase"
+    ],
+
+    deliverables: [
+      "Application architecture",
+      "User authentication",
+      "Custom dashboards",
+      "Role-based access",
+      "Deployment & handover"
+    ],
+
+    engagement:
+      "Fixed-scope application, milestone-based development or dedicated development",
+
+    faqs: [
+      {
+        q: "What type of web applications can you build?",
+        a:
+          "We build custom dashboards, portals, management systems, workflow platforms, internal tools and other browser-based applications based on your business requirements."
+      },
+      {
+        q: "Can the application integrate with other systems?",
+        a:
+          "Yes. Applications can be connected with external services and APIs when integration is required for your business workflow."
+      }
+    ]
+  }
 ];
 
+
+
 export const INDUSTRIES = [
-  { name: "Healthcare & MedTech", text: "HIPAA-aligned patient portals, telehealth platforms, clinic management and claims automation.", points: ["Patient engagement apps", "EHR & HL7/FHIR integration", "Teleconsultation platforms"] },
-  { name: "FinTech & Banking", text: "Secure lending, payments and wealth platforms built for audit trails and regulatory review.", points: ["KYC & onboarding flows", "Payment orchestration", "Risk & fraud dashboards"] },
-  { name: "Retail & E-Commerce", text: "Omnichannel storefronts, loyalty programmes and inventory systems that stay in sync.", points: ["Headless storefronts", "Loyalty & subscriptions", "Warehouse integrations"] },
-  { name: "Education & EdTech", text: "Learning platforms, assessment engines and school administration tools used at scale.", points: ["LMS platforms", "Live class & proctoring", "Student analytics"] },
-  { name: "Logistics & Supply Chain", text: "Fleet tracking, route optimisation and warehouse visibility for operations teams.", points: ["Live tracking", "Route optimisation", "Driver & partner apps"] },
-  { name: "Real Estate & PropTech", text: "Listing portals, CRM for brokers, virtual tours and tenant management systems.", points: ["Property portals", "Broker CRM", "Tenant & maintenance apps"] },
-  { name: "Travel & Hospitality", text: "Booking engines, channel managers and guest experience apps for hotels and operators.", points: ["Booking engines", "Channel manager sync", "Guest experience apps"] },
-  { name: "Manufacturing & IoT", text: "Shop-floor dashboards, device telemetry and predictive maintenance systems.", points: ["Device telemetry", "Production dashboards", "Predictive maintenance"] },
+  {
+    name: "Retail & E-Commerce",
+    text: "Digital storefronts, e-commerce platforms and business systems that help retailers sell, manage and grow online.",
+    points: [
+      "E-Commerce Websites",
+      "Online Store Management",
+      "Inventory & Order Systems",
+    ],
+  },
+
+  {
+    name: "Education & EdTech",
+    text: "Web platforms and management systems that help educational institutes manage students, courses, operations and digital learning.",
+    points: [
+      "Education Management Systems",
+      "Learning Platforms",
+      "Student & Course Portals",
+    ],
+  },
+
+  {
+    name: "Real Estate & Property",
+    text: "Digital platforms that help property businesses manage listings, leads, customers and day-to-day operations.",
+    points: [
+      "Property Listing Platforms",
+      "Real Estate CRM",
+      "Lead & Customer Management",
+    ],
+  },
+
+  {
+    name: "Healthcare & Clinics",
+    text: "Web-based solutions that help clinics and healthcare businesses manage appointments, customers, records and internal operations.",
+    points: [
+      "Clinic Management Systems",
+      "Appointment Platforms",
+      "Patient & Customer Portals",
+    ],
+  },
+
+  {
+    name: "Professional Services",
+    text: "Websites, CRMs and custom business applications that help service-based companies manage leads, customers and daily workflows.",
+    points: [
+      "Business Websites",
+      "CRM Solutions",
+      "Workflow Applications",
+    ],
+  },
+
+  {
+    name: "Manufacturing & Distribution",
+    text: "Custom ERP, inventory and business applications designed to bring operational processes into one connected platform.",
+    points: [
+      "ERP Solutions",
+      "Inventory Management",
+      "Order & Operations Systems",
+    ],
+  },
+
+  {
+    name: "Hospitality & Food",
+    text: "Digital platforms that help restaurants, hotels and hospitality businesses improve their online presence and manage operations.",
+    points: [
+      "Business & Restaurant Websites",
+      "Online Ordering Platforms",
+      "Management Systems",
+    ],
+  },
+
+  {
+    name: "Startups & New Businesses",
+    text: "From an initial idea to a working digital product, we help startups build websites, SaaS products and custom applications.",
+    points: [
+      "SaaS MVP Development",
+      "Startup Websites",
+      "Custom Web Applications",
+    ],
+  },
 ];
 
 export type Project = {
@@ -249,164 +634,257 @@ export type Project = {
   duration: string;
 };
 
+
 export const PROJECTS: Project[] = [
   {
-    slug: "medisync-patient-platform",
-    title: "MediSync — Patient Care Platform",
-    client: "MediSync Health",
-    industry: "Healthcare",
-    category: "Web & Mobile App",
-    summary: "A unified patient portal and clinician app replacing four disconnected legacy systems across 42 clinics.",
-    image: "work-3",
-    metrics: [
-      { value: "42", label: "Clinics onboarded" },
-      { value: "-63%", label: "Appointment no-shows" },
-      { value: "4.8★", label: "Patient app rating" },
-    ],
-    challenge:
-      "MediSync ran scheduling, records, billing and messaging on four separate tools. Staff re-keyed data between systems, patients called reception for everything, and no-show rates were above 20%.",
-    solution: [
-      "Ran a four-week discovery across three clinics, shadowing front-desk staff and clinicians to map every real workflow.",
-      "Built a single patient portal with booking, records, prescriptions and secure messaging, plus a clinician app for rounds and notes.",
-      "Integrated the existing EHR over HL7/FHIR so historical data stayed authoritative during the transition.",
-      "Rolled out clinic by clinic with on-site training and a two-week parallel-run before each cutover.",
-    ],
-    outcome:
-      "Within eight months all 42 clinics were live. Automated reminders and self-service rescheduling cut no-shows by 63%, and front-desk call volume dropped by nearly half.",
-    stack: ["React", "React Native", "Node.js", "PostgreSQL", "AWS", "FHIR"],
-    duration: "11 months",
-  },
-  {
-    slug: "northvault-lending",
-    title: "NorthVault — Digital Lending Suite",
-    client: "NorthVault Finance",
+    slug: "cashmitra",
+    title: "Cashmitra — Financial Web Application",
+    client: "Cashmitra",
     industry: "FinTech",
     category: "Web Application",
-    summary: "An end-to-end loan origination system that took approval times from days to minutes.",
+    summary:
+      "A custom web application built to deliver a structured digital experience for Cashmitra and its users.",
+
+    image: "work-3",
+
+    metrics: [
+      { value: "Web App", label: "Project Type" },
+      { value: "Custom", label: "Built for Purpose" },
+      { value: "End-to-End", label: "Development" },
+    ],
+
+    challenge:
+      "Cashmitra required a dedicated web-based application rather than a simple informational website. The platform needed to present its functionality through a structured, responsive and user-friendly digital experience.",
+
+    solution: [
+      "Designed and developed a responsive web application around the product's specific requirements and user journeys.",
+      "Created a structured interface that makes the platform easier to navigate and interact with across different devices.",
+      "Implemented the required application logic and supporting functionality to turn the product requirements into a working web platform.",
+      "Focused on maintainable architecture and a foundation that can support future improvements and feature expansion.",
+    ],
+
+    outcome:
+      "Delivered a dedicated web application for Cashmitra, giving the business a purpose-built digital platform instead of relying on a conventional static website.",
+
+    stack: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JavaScript",
+    ],
+
+    duration: "Project-based development",
+  },
+
+  {
+    slug: "solar-fight-night",
+    title: "Solar Fight Night — Event Platform",
+    client: "Solar Fight Night",
+    industry: "Renewable Energy & Events",
+    category: "Web Platform",
+    summary:
+      "A digital platform for a renewable-energy community event connecting industry leaders, sponsors, attendees and nonprofit initiatives.",
+
     image: "work-2",
+
     metrics: [
-      { value: "9 min", label: "Median approval time" },
-      { value: "3.2x", label: "Applications processed" },
-      { value: "99.97%", label: "Platform uptime" },
+      { value: "18+", label: "Years of Events" },
+      { value: "16K+", label: "Tickets Sold" },
+      { value: "$1.87M", label: "Funds Raised" },
     ],
+
     challenge:
-      "Loan applications arrived by email and spreadsheet. Underwriters chased documents manually, and average approval took four working days — losing deals to faster competitors.",
+      "Solar Fight Night brings together leaders and professionals from the renewable energy industry while supporting nonprofit organisations focused on clean-energy access and climate solutions. The digital experience needed to communicate the event, showcase sponsors, support ticketing and keep the community engaged.",
+
     solution: [
-      "Designed a guided application flow with document capture, OCR extraction and automated KYC verification.",
-      "Built a rules engine so low-risk applications auto-approve while edge cases route to human underwriters with full context.",
-      "Added an audit trail on every decision to satisfy regulatory review without manual report building.",
-      "Deployed on a hardened AWS setup with encryption at rest, role-based access and quarterly penetration testing.",
+      "Developed a modern event-focused web experience that presents the Solar Fight Night brand, mission and upcoming events clearly.",
+      "Structured event information so visitors can discover upcoming events, previous experiences and important event details.",
+      "Integrated a digital ticketing journey that allows attendees to secure their place and complete payment through supported payment methods.",
+      "Created sections for sponsors, nonprofit organisations, testimonials, event history and community engagement.",
     ],
+
     outcome:
-      "Median approval dropped to nine minutes for standard applications. The same underwriting team now handles 3.2x the volume with fewer escalations.",
-    stack: ["Next.js", "TypeScript", "Python", "PostgreSQL", "AWS", "Terraform"],
-    duration: "9 months",
+      "The platform provides Solar Fight Night with a central digital destination for promoting its events, engaging the renewable-energy community, supporting ticket sales and highlighting its nonprofit mission.",
+
+    stack: [
+      "React",
+      "JavaScript",
+      "Node.js",
+      "REST APIs",
+      "Payment Integration",
+    ],
+
+    duration: "Project-based development",
   },
+
   {
-    slug: "urbanroots-commerce",
-    title: "UrbanRoots — Headless Commerce",
-    client: "UrbanRoots Living",
-    industry: "Retail",
-    category: "E-Commerce",
-    summary: "A replatform to headless commerce that survived a 14x traffic spike on launch weekend.",
+    slug: "freal-erp",
+    title: "f'real — Business ERP System",
+    client: "f'real",
+    industry: "Food & Beverage",
+    category: "ERP",
+    summary:
+      "A private ERP system developed to support business operations and internal management for a large food and beverage brand.",
+
     image: "work-1",
+
     metrics: [
-      { value: "+118%", label: "Conversion rate" },
-      { value: "0.9s", label: "Largest contentful paint" },
-      { value: "14x", label: "Peak traffic handled" },
+      { value: "ERP", label: "System Type" },
+      { value: "Private", label: "Internal Platform" },
+      { value: "Custom", label: "Business Workflows" },
     ],
+
     challenge:
-      "A heavily customised legacy store took six seconds to load on mobile. Sale events regularly took the site offline, and merchandising changes required developer time.",
+      "The business required a private internal system to manage operational workflows through a centralised platform rather than depending on disconnected processes and tools.",
+
     solution: [
-      "Migrated 24,000 SKUs to a headless architecture with a React storefront and CDN-cached catalogue pages.",
-      "Rebuilt search and filtering on Algolia, cutting time-to-first-result to under 100ms.",
-      "Gave the merchandising team a visual editor for landing pages, removing developers from the campaign loop.",
-      "Load-tested to 14x historical peak before launch, with autoscaling and a static fallback storefront.",
+      "Designed and developed a private ERP platform around the organisation's internal business requirements.",
+      "Structured the system around role-based workflows so different users can access the information and functionality relevant to their responsibilities.",
+      "Built management interfaces to bring operational information into a centralised digital environment.",
+      "Developed the system with flexibility in mind so additional business requirements and modules can be introduced over time.",
     ],
+
     outcome:
-      "Mobile conversion more than doubled. The first sale event after launch drove record revenue with zero downtime and no engineering escalation.",
-    stack: ["Shopify Hydrogen", "React", "Algolia", "Cloudflare", "GraphQL"],
-    duration: "6 months",
+      "Delivered a private ERP platform that provides a centralised environment for managing internal business operations and workflows.",
+
+    stack: [
+      "React",
+      "Node.js",
+      "Express",
+      "Database",
+      "REST APIs",
+    ],
+
+    duration: "Project-based development",
   },
+
   {
-    slug: "fleetline-logistics",
-    title: "FleetLine — Fleet Operations Console",
-    client: "FleetLine Logistics",
-    industry: "Logistics",
-    category: "Web & IoT",
-    summary: "Live tracking and route optimisation across a 1,400-vehicle fleet in seven states.",
+    slug: "sealventures-management-system",
+    title: "SealVentures — Business Management System",
+    client: "SealVentures India",
+    industry: "Manufacturing & Engineering",
+    category: "Web Application & Management System",
+    summary:
+      "A complete private management system developed for a mechanical engineering and manufacturing business to centralise its operational processes.",
+
     image: "abstract",
+
     metrics: [
-      { value: "1,400", label: "Vehicles tracked" },
-      { value: "-19%", label: "Fuel cost per trip" },
-      { value: "6M+", label: "Daily telemetry events" },
+      { value: "Full System", label: "Management Platform" },
+      { value: "Private", label: "Business Operations" },
+      { value: "Custom", label: "Built Around Workflow" },
     ],
+
     challenge:
-      "Dispatchers planned routes on paper and phoned drivers for updates. Customers had no delivery visibility, and fuel costs were rising without explanation.",
+      "SealVentures operates across precision engineering and manufacturing, with a broad product portfolio including mechanical seals, sealing components and support systems. The business needed a dedicated management platform to bring its internal processes into one place.",
+
     solution: [
-      "Built an ingestion pipeline handling six million telemetry events a day from on-board devices.",
-      "Created a dispatcher console with live map, exception alerts and drag-to-reassign scheduling.",
-      "Added a route optimisation service accounting for load, traffic windows and driver hours.",
-      "Shipped a driver app with offline support for low-coverage highway routes.",
+      "Designed and developed a custom management system around the company's business and operational requirements.",
+      "Created centralised management interfaces to organise business information and day-to-day operations.",
+      "Structured the platform to support product and business data relevant to a manufacturing environment.",
+      "Connected the management experience with the company's broader digital presence so the system could support internal operations alongside the public-facing website.",
     ],
+
     outcome:
-      "Fuel cost per trip fell 19% within two quarters. Customer delivery-status calls dropped sharply after a public tracking link was introduced.",
-    stack: ["React", "Node.js", "Kafka", "TimescaleDB", "Flutter", "Kubernetes"],
-    duration: "13 months",
+      "Delivered a complete private management platform that gives SealVentures a centralised digital environment for managing its business operations.",
+
+    stack: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST APIs",
+    ],
+
+    duration: "Project-based development",
   },
+
   {
-    slug: "brightpath-learning",
-    title: "BrightPath — Learning Platform",
-    client: "BrightPath Education",
-    industry: "EdTech",
-    category: "Platform",
-    summary: "A live-class and assessment platform serving 120,000 students across three countries.",
+    slug: "qremsia",
+    title: "Qremsia — Bakery Digital Platform",
+    client: "Qremsia",
+    industry: "Bakery & Food",
+    category: "E-Commerce & Management System",
+    summary:
+      "A complete digital ecosystem for a bakery combining a customer-facing website with online ordering and an internal business management system.",
+
     image: "hero",
+
     metrics: [
-      { value: "120k", label: "Active students" },
-      { value: "+41%", label: "Course completion" },
-      { value: "12k", label: "Concurrent live seats" },
+      { value: "Online", label: "Ordering System" },
+      { value: "360°", label: "Business Management" },
+      { value: "Custom", label: "Digital Platform" },
     ],
+
     challenge:
-      "BrightPath stitched together video calls, spreadsheets and a basic CMS. Teachers spent hours on admin and dropout rates climbed after week three of every cohort.",
+      "Qremsia needed more than a simple bakery website. Alongside its public digital presence, the business required a system for managing online orders, employees, stock, inventory and other day-to-day operations.",
+
     solution: [
-      "Unified live classes, recordings, assignments and grading into one platform with a single student timeline.",
-      "Built an assessment engine with question banks, auto-grading and plagiarism checks.",
-      "Added progress nudges and teacher-facing risk flags for students trending toward dropout.",
-      "Scaled live video to 12,000 concurrent seats with adaptive bitrate and regional edge routing.",
+      "Designed and developed the customer-facing Qremsia website to present the bakery's products and brand digitally.",
+      "Built an online ordering experience that allows customers to browse products and place orders digitally.",
+      "Developed a private management system for handling orders, employees, stock and inventory.",
+      "Centralised operational information so the business can manage different areas of its daily workflow through one system.",
     ],
+
     outcome:
-      "Course completion improved 41% year on year, and teacher admin time fell by roughly six hours a week per cohort.",
-    stack: ["Next.js", "WebRTC", "Node.js", "Redis", "PostgreSQL", "GCP"],
-    duration: "10 months",
+      "Delivered a complete digital solution that connects Qremsia's customer-facing online presence with its internal business management, ordering and inventory workflows.",
+
+    stack: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Firebase",
+      "Payment Integration",
+    ],
+
+    duration: "Project-based development",
   },
+
   {
-    slug: "havenstay-booking",
-    title: "HavenStay — Booking Engine",
-    client: "HavenStay Hotels",
-    industry: "Hospitality",
-    category: "Web Application",
-    summary: "A direct booking engine that cut third-party commission dependency across 31 properties.",
+    slug: "securezone",
+    title: "SecureZone — Operations Web Application",
+    client: "SecureZone",
+    industry: "Security Services",
+    category: "Web Application & ERP",
+    summary:
+      "A custom web application and ERP-style system designed to support operational requirements and provide a centralised management environment.",
+
     image: "about",
+
     metrics: [
-      { value: "+87%", label: "Direct bookings" },
-      { value: "31", label: "Properties live" },
-      { value: "-₹4.1cr", label: "Annual commission saved" },
+      { value: "Web App", label: "Application Type" },
+      { value: "ERP", label: "Management System" },
+      { value: "Custom", label: "Business Solution" },
     ],
+
     challenge:
-      "Over 70% of bookings came through OTAs at 18–22% commission. The group's own website converted poorly and rates fell out of sync across channels.",
+      "SecureZone required a dedicated digital system that could support its operational needs when required, rather than depending entirely on separate manual processes.",
+
     solution: [
-      "Rebuilt the booking flow to three steps with transparent pricing and instant confirmation.",
-      "Connected a channel manager so rates and inventory stay synchronised across every distribution partner.",
-      "Introduced a member rate programme with a loyalty wallet to reward direct booking.",
-      "Localised the experience in four languages and three currencies for key source markets.",
+      "Designed and developed a dedicated web application around SecureZone's operational requirements.",
+      "Built an ERP-style management environment to organise important business information and workflows.",
+      "Created a structured interface that allows authorised users to access and manage the functionality required by the organisation.",
+      "Kept the system modular so additional operational features can be introduced as requirements evolve.",
     ],
+
     outcome:
-      "Direct bookings grew 87% in the first year, meaningfully reducing commission outflow while keeping occupancy stable.",
-    stack: ["React", "Laravel", "MySQL", "Stripe", "Redis", "AWS"],
-    duration: "7 months",
+      "Delivered a purpose-built web application and management platform that provides SecureZone with a centralised digital system for its operational requirements.",
+
+    stack: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST APIs",
+    ],
+
+    duration: "Project-based development",
   },
 ];
+
+
 
 export const PROCESS = [
   { step: "01", title: "Discover", text: "Workshops, stakeholder interviews and technical audit. We map goals, constraints, users and success metrics before proposing anything.", output: "Discovery report, feature map, success metrics" },

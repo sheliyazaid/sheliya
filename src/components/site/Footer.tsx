@@ -59,11 +59,12 @@ export function Footer() {
 
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-14 md:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
-          <div className="flex items-center gap-2.5">
-            <span className="grid size-9 place-items-center rounded-md bg-brand-gradient text-sm font-bold text-primary-foreground">
-              S
-            </span>
-            <span className="text-lg font-extrabold tracking-tight">SHELIYA</span>
+          <div className="flex items-center">
+            <img
+              src="/footerLogo.png"
+              alt="Sheliya"
+              className="block h-16 w-auto object-contain"
+            />
           </div>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink-muted">
             SHELIYA is a digital product engineering and growth agency. Since {COMPANY.founded} we have delivered 650+
